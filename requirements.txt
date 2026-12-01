@@ -1,0 +1,7 @@
+qiskit>=2.0
+qiskit-optimization>=0.7
+qiskit-aer>=0.17
+scipy>=1.11
+numpy>=1.26
+# only needed for run_hardware.py on IBM devices:
+qiskit-ibm-runtime>=0.40
